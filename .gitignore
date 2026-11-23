@@ -33,3 +33,6 @@ examples/gltf_transparency_tests/out/
 # Genesis surface tests: render outputs
 examples/surface_tests/out/
 examples/surface_tests/textures/
+
+# Light and exposure tests: render outputs
+examples/light_exposure_tests/out/
